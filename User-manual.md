@@ -81,7 +81,19 @@ Every note contains a creation timestamp, note text, and buttons for note editin
 
 ## App navigation
 
-`Dataans` supports rich keybindings support for app navigation and all of them are configurable (see [Configuring](#)).
+`Dataans` supports rich keybindings support for app navigation and all of them are configurable (see [Configuring](https://github.com/TheBestTvarynka/Dataans/wiki/User-manual#configuring)).
+
+| Action | Default key combination |
+|-|-|
+| `toggle-spaces-bar` (toggle side bar) | `ControlLeft+keyS` |
+| `create-space` | `ControlLeft+keyN` |
+| `edit-current-space` | `ControlLeft+keyE` |
+| `delete-current-space` | `ControlLeft+Delete`
+| `select-prev-list-item` | `AltLeft+Digit1` |
+| `select-next-list-item` | `AltLeft+Digit2` |
+| `find-note` | `ControlLeft+keyF`
+
+`select-prev/next-list-item` means to navigate up/down in the spaces/found notes list.
 
 ## Text editing
 

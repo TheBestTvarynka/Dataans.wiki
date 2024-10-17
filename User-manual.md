@@ -1,3 +1,13 @@
+# Configuring
+
+The only way to configure the application is by editing the `config.toml` file. It is located in `${APP_DATA_DIR}/com.tbt.dataans/configs` directory. The `${APP_DATA_DIR}` value is platform-specific:
+
+- **Linux:** Resolves to `$XDG_DATA_HOME` or `$HOME/.local/share`.
+- **macOS:** Resolves to `$HOME/Library/Application Support`.
+- **Windows:** Resolves to `{FOLDERID_RoamingAppData}`.
+
+Remember: **you need to restart the app to apply changes**.
+
 # Main UI components
 
 Let's take this screenshot:
@@ -71,7 +81,7 @@ Every note contains a creation timestamp, note text, and buttons for note editin
 
 ## App navigation
 
-`Dataans` supports rich keybindings support for app navigation and all of them are configurable.
+`Dataans` supports rich keybindings support for app navigation and all of them are configurable (see [Configuring](#)).
 
 ## Text editing
 

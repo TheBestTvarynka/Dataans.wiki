@@ -95,6 +95,8 @@ Every note contains a creation timestamp, note text, and buttons for note editin
 
 `select-prev/next-list-item` means to navigate up/down in the spaces/found notes list.
 
+Any pop-up window can be closed with the `esc` key or submitted with the `enter` key.
+
 ## Text editing
 
 You can use keybindings to format your text when typing a note. Text editing keybindings are not configurable.

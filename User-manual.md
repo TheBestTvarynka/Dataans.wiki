@@ -66,3 +66,20 @@ This section contains all the notes in the current space. All notes are sorted b
 Every note contains a creation timestamp, note text, and buttons for note editing/deletion (visible on hover):
 
 ![image](https://github.com/user-attachments/assets/7818231e-1cce-4bc0-9ca5-46b83b14ece4)
+
+# Keybindings
+
+## App navigation
+
+`Dataans` supports rich keybindings support for app navigation and all of them are configurable.
+
+## Text editing
+
+You can use keybindings to format your text when typing a note. Text editing keybindings are not configurable.
+
+| Action | Key combination |
+|-|-|
+| Create link | `ctrl+k` |
+| Strong (bold) text | `ctrl+b` |
+| Cursive (italic) text | `ctrl+i` |
+| In-line code | `ctrl+shift+m` |

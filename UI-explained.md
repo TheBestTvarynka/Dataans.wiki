@@ -36,6 +36,5 @@ The user can create a new space or enter the search queue using this panel.
 
 The sidebar is used for listing user's spaces or found notes. As the toolbar, the sidebar also has two states: minimized and expanded.
 
-![image](https://github.com/user-attachments/assets/0ff1d3e8-1782-41f5-b27b-1f24c97fc46e)
-
-![image](https://github.com/user-attachments/assets/a11bc375-18d6-41a1-82ae-74c4a60a9ef2)
+| ![image](https://github.com/user-attachments/assets/0ff1d3e8-1782-41f5-b27b-1f24c97fc46e) | ![image](https://github.com/user-attachments/assets/a11bc375-18d6-41a1-82ae-74c4a60a9ef2)
+|-|-|

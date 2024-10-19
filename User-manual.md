@@ -1,12 +1,33 @@
 # Configuring
 
-The only way to configure the application is by editing the `config.toml` file. It is located in `${APP_DATA_DIR}/com.tbt.dataans/configs` directory. The `${APP_DATA_DIR}` value is platform-specific:
+Remember: **you need to restart the app to apply changes**.
+
+The only way to configure the application is by editing the `config.toml` file. It is in `${APP_DATA_DIR}/com.tbt.dataans/configs` directory. The `${APP_DATA_DIR}` value is platform-specific:
 
 - **Linux:** Resolves to `$XDG_DATA_HOME` or `$HOME/.local/share`.
 - **macOS:** Resolves to `$HOME/Library/Application Support`.
 - **Windows:** Resolves to `{FOLDERID_RoamingAppData}`.
 
-Remember: **you need to restart the app to apply changes**.
+## Color theme
+
+The color theme is also configurable. All values are defined in a separate `.toml` file. The `Dataans` has a default one, but you can change it or create your theme file and set its name in the `config.toml`. But remember, that the theme file should be placed in `${APP_DATA_DIR}/com.tbt.dataans/configs`.
+
+The theme file looks like this:
+
+```toml
+# dark_theme.toml
+notes-background-color = "#232634"
+notes-border-color = "#24192a"
+spaces-background-color = "#232634"
+spaces-tools-background-color = "#232634"
+spaces-tools-border-color = "#c6c4af"
+spaces-tools-text-color = "#c6c4af"
+messages-info-background-color = "#232634"
+messages-info-text-color = "#ababad"
+# ...
+```
+
+This config file is just converted to `CSS` code and injected into the DOM (here: [injecting](https://github.com/TheBestTvarynka/Dataans/blob/8f2a3a4e8004cb88afd8c670ed6156b7fd8369c2/dataans/src/app.rs#L81) and [to CSS conversion](https://github.com/TheBestTvarynka/Dataans/blob/8f2a3a4e8004cb88afd8c670ed6156b7fd8369c2/dataans/common/src/lib.rs#L31-L36)). So, you can set any CSS-valid values you want.
 
 # Main UI components
 
